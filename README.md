@@ -25,4 +25,4 @@ My information systems degree from CESI was assessed by WES as equivalent to a C
 
 Based in Oran, Algeria. Open to on-site, hybrid and remote roles in Canada outside Quebec. Canadian permanent residence approved (COPR issued). No employer sponsorship required after landing. Flexible relocation date.
 
-[Portfolio](https://jalilhadjhabib.com/) · [LinkedIn](https://www.linkedin.com/in/jalilhadjhabib/) · [Email](mailto:jhadjhabib@gmail.com)
+[Professional portfolio](https://jalilhadjhabib.com/) · [Interactive Windows 11 portfolio](https://jalilhadjhabib.com/desktop/) · [LinkedIn](https://www.linkedin.com/in/jalilhadjhabib/) · [Email](mailto:jhadjhabib@gmail.com)
