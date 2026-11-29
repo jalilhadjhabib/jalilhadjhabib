@@ -1,28 +1,28 @@
 # Jalil Hadj Habib
 
-**Full-Stack Developer · Laravel, PHP, React, Next.js and TypeScript**
+**Full-Stack Developer · 3+ years of professional experience**
 
-I have 3+ years of professional experience building B2B software, SaaS products and mobile applications. I work across product requirements, user interfaces, REST APIs, data modelling, AI integrations and deployment.
+I build SaaS, B2B and mobile applications, from product workflows and REST APIs to production deployment. At **Biteye**, where I have worked since August 2023, I reduced deployment time from two hours to 15 minutes.
 
-Based in Oran, Algeria. Open to intermediate full-stack roles and relocation within Canada outside Quebec, as well as remote opportunities. Canadian permanent residence has been approved. No employer sponsorship is needed after admission to Canada.
+**Backend** · PHP, Laravel, REST APIs  
+**Frontend** · React, Next.js, TypeScript  
+**DevOps** · Linux, Docker, Nginx, Cloudflare, GitHub Actions, CI/CD
 
-## Selected work
+## Selected projects
 
 | Project | What it does |
 | --- | --- |
-| [MaRéceptionniste](https://mareceptionniste.fr/) | AI receptionist SaaS for plumbers in Quebec. It helps capture requests from calls and web chat and gives teams one place to follow up and manage appointments. |
-| [Mizaneytek](https://github.com/jalilhadjhabib/mizaneytek-showcase) · [Live app](https://mizaneytek.jalilhadjhabib.com/) | Personal finance PWA with multi-currency accounts, budgets, recurring transactions and forecasts. |
-| [GymTracker](https://gymtracker.jalilhadjhabib.com/) | Workout planning and logging, with nutrition, hydration, sleep and progress tracking in one app. |
-| [Portfolio](https://jalilhadjhabib.com/) | Interactive desktop-style portfolio with project work, experience and CVs. |
+| [MaRéceptionniste](https://mareceptionniste.fr/) | AI receptionist that captures calls and web requests for plumbers in Quebec. |
+| [À toute](https://a-tte.fr/) | Mobile app in development that compares travel times to help groups choose a fair meeting place. |
+| [Mizaneytek](https://github.com/jalilhadjhabib/mizaneytek-showcase) | Personal finance PWA for multi-currency accounts, budgets and forecasts. |
+| [TCF Canada Expert](https://tcf-canada-expert.com/) | TCF Canada preparation platform focused on written and spoken French. |
+| [GymTracker](https://gymtracker.jalilhadjhabib.com/) | Workout planning and logging with nutrition, hydration and progress tracking. |
+| [Vision Mobile](https://github.com/jalilhadjhabib/vision-mobile-showcase) | Responsive request-management app integrated with Biteye’s Vision Workspace. |
 
-## Professional experience
+## Education and availability
 
-At Biteye Group, I worked on [Vision Mobile](https://github.com/jalilhadjhabib/vision-mobile-showcase), a responsive request-management app integrated with Vision Workspace. I also built a [sales workflow application](https://github.com/jalilhadjhabib/biteye-group-sales-showcase) during my final-year internship, covering lead tracking, appointment scheduling and reporting.
+My information systems degree from CESI was assessed by WES as equivalent to a Canadian master’s degree.
 
-**Backend** · PHP, Laravel and REST APIs  
-**Frontend** · React, Next.js and TypeScript  
-**DevOps** · Git, CI/CD and deployment
+Based in Oran, Algeria. Open to on-site, hybrid and remote roles in Canada outside Quebec. Canadian permanent residence approved (COPR issued). No employer sponsorship required after landing. Flexible relocation date.
 
-**Education** · CESI engineering degree in information systems, assessed by WES as equivalent to a Canadian master's degree.
-
-[Portfolio](https://jalilhadjhabib.com/) · [LinkedIn](https://www.linkedin.com/in/jalil-hadj-habib-790420243/)
+[Portfolio](https://jalilhadjhabib.com/) · [LinkedIn](https://www.linkedin.com/in/jalilhadjhabib/) · [Email](mailto:jhadjhabib@gmail.com)
