@@ -40,13 +40,13 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/jalilhadjhabib/mareceptionniste-showcase"><img src="assets/projects/mareceptionniste.webp" alt="MaRéceptionniste dashboard"></a><br>
       <b>MaRéceptionniste</b> · AI receptionist SaaS<br>
       <sub>Answers calls and website chats for plumbers in Quebec, captures requests and books appointments.</sub><br>
       <sub><a href="https://mareceptionniste.fr/">Live</a> · <a href="https://github.com/jalilhadjhabib/mareceptionniste-showcase">Showcase</a></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/jalilhadjhabib/a-tte-showcase"><img src="assets/projects/a-toute.webp" alt="À toute landing page"></a><br>
       <b>À toute</b> · Mobile app, personal project<br>
       <sub>Finds the fairest meeting point for 2 to 6 people around Paris from everyone's real transit time.</sub><br>
@@ -54,13 +54,13 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/jalilhadjhabib/mizaneytek-showcase"><img src="assets/projects/mizaneytek.webp" alt="Mizaneytek dashboard"></a><br>
       <b>Mizaneytek</b> · Personal finance PWA<br>
       <sub>Multi-account, multi-currency budgets, recurring transactions, forecasts and reports.</sub><br>
       <sub><a href="https://mizaneytek.jalilhadjhabib.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/mizaneytek-showcase">Showcase</a></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/jalilhadjhabib/tcf-canada-expert-showcase"><img src="assets/projects/tcf-canada-expert.webp" alt="TCF Canada Expert landing page"></a><br>
       <b>TCF Canada Expert</b> · Exam preparation platform<br>
       <sub>Placement test, AI feedback reviewed by teachers, live group sessions and an admin space.</sub><br>
@@ -68,13 +68,13 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/jalilhadjhabib/gymtracker-showcase"><img src="assets/projects/gymtracker.webp" alt="GymTracker dashboard"></a><br>
       <b>GymTracker</b> · Fitness tracking<br>
       <sub>Programs, sets and weights, nutrition, sleep and progress charts, in English, French and Arabic.</sub><br>
       <sub><a href="https://gymtracker.jalilhadjhabib.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/gymtracker-showcase">Showcase</a></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/jalilhadjhabib/vision-mobile-showcase"><img src="assets/projects/vision-mobile.webp" alt="Vision Mobile dashboard"></a><br>
       <b>Vision Mobile</b> · Built at Biteye<br>
       <sub>Responsive request management for users of Biteye's Vision Workspace.</sub><br>
