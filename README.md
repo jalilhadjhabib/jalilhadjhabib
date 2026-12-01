@@ -2,7 +2,7 @@
 
 I design, build and ship complete products: SaaS, mobile apps and business platforms, from the database and API to production. 3+ years of professional experience, full-stack developer at **Biteye** since August 2023.
 
-🇨🇦 **Canadian permanent residence approved** · no sponsorship needed · open to on-site, hybrid and remote roles in Canada (outside Quebec)
+🍁 **Canadian permanent residence approved** · no sponsorship needed · open to on-site, hybrid and remote roles in Canada (outside Quebec)
 
 [Portfolio](https://jalilhadjhabib.com/) · [Résumé (PDF)](https://jalilhadjhabib.com/cv/CV_Hadj_Habib_Jalil_FullStack_Developer_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/jalilhadjhabib/) · [Email](mailto:jhadjhabib@gmail.com)
 
