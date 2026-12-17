@@ -41,7 +41,7 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/jalilhadjhabib/mareceptionniste-showcase"><img src="assets/projects/mareceptionniste.webp" alt="MaRéceptionniste requests inbox"></a><br>
+      <a href="https://github.com/jalilhadjhabib/mareceptionniste-showcase"><img src="assets/projects/mareceptionniste.webp" alt="MaRéceptionniste home page"></a><br>
       <b>MaRéceptionniste</b> · AI receptionist SaaS<br>
       <sub>Answers calls for building trades and home services in Quebec, captures requests and books appointments.</sub><br>
       <sub><a href="https://mareceptionniste.fr/">Live</a> · <a href="https://github.com/jalilhadjhabib/mareceptionniste-showcase">Showcase</a></sub>
