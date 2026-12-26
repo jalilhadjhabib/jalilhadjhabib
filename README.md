@@ -97,24 +97,24 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://cloud.biteye-group.com/"><img src="assets/projects/biteye-cloud.webp" alt="Biteye Cloud presentation page"></a><br>
+      <a href="https://github.com/jalilhadjhabib/biteye-cloud-showcase"><img src="assets/projects/biteye-cloud.webp" alt="Biteye Cloud presentation page"></a><br>
       <b>Biteye Cloud</b> · Online CRM, built at Biteye<br>
       <sub>Clients, quotes, invoices, projects and support, on Perfex CRM customised for Biteye.</sub><br>
-      <sub><a href="https://cloud.biteye-group.com/">Live</a></sub>
+      <sub><a href="https://cloud.biteye-group.com/landing">Live</a> · <a href="https://github.com/jalilhadjhabib/biteye-cloud-showcase">Showcase</a></sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://traumatologue-orthopediste-oran.com/"><img src="assets/projects/orthopedic-surgeon.webp" alt="Orthopaedic surgeon website home page"></a><br>
+      <a href="https://github.com/jalilhadjhabib/orthopedic-surgeon-website-showcase"><img src="assets/projects/orthopedic-surgeon.webp" alt="Orthopaedic surgeon website home page"></a><br>
       <b>Dr. ALLAOUI</b> · Orthopaedic surgeon website<br>
       <sub>Specialities, consultation hours and appointment requests in French and Arabic.</sub><br>
-      <sub><a href="https://traumatologue-orthopediste-oran.com/">Live</a></sub>
+      <sub><a href="https://traumatologue-orthopediste-oran.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/orthopedic-surgeon-website-showcase">Showcase</a></sub>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top" align="center">
-      <a href="https://reeducation-oran.com/"><img src="assets/projects/rehab-clinic.webp" alt="Rehabilitation clinic website home page" width="50%"></a><br>
+      <a href="https://github.com/jalilhadjhabib/rehab-clinic-website-showcase"><img src="assets/projects/rehab-clinic.webp" alt="Rehabilitation clinic website home page" width="50%"></a><br>
       <b>Stambouli Rééducation</b> · Rehabilitation clinic website<br>
       <sub>Care services, care path and appointment requests in French and Arabic.</sub><br>
-      <sub><a href="https://reeducation-oran.com/">Live</a></sub>
+      <sub><a href="https://reeducation-oran.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/rehab-clinic-website-showcase">Showcase</a></sub>
     </td>
   </tr>
 </table>
