@@ -55,7 +55,7 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/jalilhadjhabib/mizaneytek-showcase"><img src="assets/projects/mizaneytek.webp" alt="Mizaneytek dashboard"></a><br>
+      <a href="https://github.com/jalilhadjhabib/mizaneytek-showcase"><img src="assets/projects/mizaneytek.webp" alt="Mizaneytek landing page"></a><br>
       <b>Mizaneytek</b> · Personal finance PWA<br>
       <sub>Multi-account, multi-currency budgets, recurring transactions, forecasts and reports.</sub><br>
       <sub><a href="https://mizaneytek.jalilhadjhabib.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/mizaneytek-showcase">Showcase</a></sub>
@@ -69,16 +69,30 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/jalilhadjhabib/gymtracker-showcase"><img src="assets/projects/gymtracker.webp" alt="GymTracker dashboard"></a><br>
+      <a href="https://github.com/jalilhadjhabib/gymtracker-showcase"><img src="assets/projects/gymtracker.webp" alt="GymTracker landing page"></a><br>
       <b>GymTracker</b> · Fitness tracking<br>
       <sub>Programs, sets and weights, nutrition, sleep and progress charts, in English, French and Arabic.</sub><br>
       <sub><a href="https://gymtracker.jalilhadjhabib.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/gymtracker-showcase">Showcase</a></sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/jalilhadjhabib/vision-mobile-showcase"><img src="assets/projects/vision-mobile.webp" alt="Vision Mobile dashboard"></a><br>
+      <a href="https://github.com/jalilhadjhabib/vision-mobile-showcase"><img src="assets/projects/vision-mobile.webp" alt="Vision Mobile landing page"></a><br>
       <b>Vision Mobile</b> · Built at Biteye<br>
       <sub>Responsive request management for users of Biteye's Vision Workspace.</sub><br>
       <sub><a href="https://vision-group-mobile.com/">Sign-in</a> · <a href="https://github.com/jalilhadjhabib/vision-mobile-showcase">Showcase</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/jalilhadjhabib/biteye-group-showcase"><img src="assets/projects/biteye-group.webp" alt="Biteye Group home page"></a><br>
+      <b>Biteye Group</b> · Corporate website, built at Biteye<br>
+      <sub>Public site, appointment booking, client space and admin space for Biteye and its VISION software.</sub><br>
+      <sub><a href="https://biteye-group.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/biteye-group-showcase">Showcase</a></sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/jalilhadjhabib/portfolio-windows-showcase"><img src="assets/projects/portfolio-windows.webp" alt="Windows 11 portfolio desktop with the Start menu open"></a><br>
+      <b>Windows 11 Portfolio</b> · Interactive desktop<br>
+      <sub>A Windows 11 desktop rebuilt in plain HTML, CSS and JavaScript, with working apps and a terminal.</sub><br>
+      <sub><a href="https://jalilhadjhabib.com/desktop/">Live</a> · <a href="https://github.com/jalilhadjhabib/portfolio-windows-showcase">Showcase</a></sub>
     </td>
   </tr>
 </table>
