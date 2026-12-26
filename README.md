@@ -4,7 +4,7 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
 
 🍁 **Canadian permanent residence approved** · no employer sponsorship required after landing · open to on-site, hybrid and remote roles in Canada (outside Quebec)
 
-[Portfolio](https://jalilhadjhabib.com/) · [Résumé (PDF)](https://jalilhadjhabib.com/cv/CV_Hadj_Habib_Jalil_FullStack_Developer_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/jalilhadjhabib/) · [Email](mailto:jhadjhabib@gmail.com)
+[Portfolio](https://jalilhadjhabib.com/) · [Résumé (PDF)](https://jalilhadjhabib.com/cv/Abdel_Djalil_Hadj_Habib.pdf) · [LinkedIn](https://www.linkedin.com/in/jalilhadjhabib/) · [Email](mailto:jhadjhabib@gmail.com)
 
 <img src="assets/banner.webp" width="100%" alt="Screens of MaRéceptionniste, Mizaneytek, GymTracker and À toute">
 
