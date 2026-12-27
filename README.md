@@ -77,8 +77,8 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/jalilhadjhabib/vision-mobile-showcase"><img src="assets/projects/vision-mobile.webp" alt="Vision Mobile landing page"></a><br>
       <b>Vision Mobile</b> · Built at Biteye<br>
-      <sub>Responsive request management for users of Biteye's Vision Workspace.</sub><br>
-      <sub><a href="https://vision-group-mobile.com/">Sign-in</a> · <a href="https://github.com/jalilhadjhabib/vision-mobile-showcase">Showcase</a></sub>
+      <sub>Approve or refuse requests with a swipe, presented on a 3D phone visitors can try.</sub><br>
+      <sub><a href="https://vision-group-mobile.com/landing">Live</a> · <a href="https://github.com/jalilhadjhabib/vision-mobile-showcase">Showcase</a></sub>
     </td>
   </tr>
   <tr>
@@ -96,8 +96,28 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top" align="center">
-      <a href="https://github.com/jalilhadjhabib/orthopedic-surgeon-website-showcase"><img src="assets/projects/orthopedic-surgeon.webp" alt="Orthopaedic surgeon website home page" width="50%"></a><br>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/jalilhadjhabib/biteye-cloud-showcase"><img src="assets/projects/biteye-cloud.webp" alt="Biteye Cloud landing page"></a><br>
+      <b>Biteye Cloud</b> · Business platform, built at Biteye<br>
+      <sub>Leads, quotes, invoices and appointments for the Biteye team, told in animated 3D scenes.</sub><br>
+      <sub><a href="https://cloud.biteye-group.com/landing">Live</a> · <a href="https://github.com/jalilhadjhabib/biteye-cloud-showcase">Showcase</a></sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/jalilhadjhabib/orl-allaoui-showcase"><img src="assets/projects/orl-allaoui.webp" alt="ORL Allaoui home page"></a><br>
+      <b>ORL Allaoui</b> · ENT clinic website<br>
+      <sub>Live opening status, everyday reasons to visit, examinations in plain words and online booking.</sub><br>
+      <sub><a href="https://orl-allaoui.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/orl-allaoui-showcase">Showcase</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/jalilhadjhabib/stambouli-reeducation-showcase"><img src="assets/projects/stambouli-reeducation.webp" alt="Stambouli Rééducation home page"></a><br>
+      <b>Stambouli Rééducation Oran</b> · Rehabilitation clinic website<br>
+      <sub>A calm patient site in French and Arabic, with right-to-left layout and quick contact.</sub><br>
+      <sub><a href="https://reeducation-oran.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/stambouli-reeducation-showcase">Showcase</a></sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/jalilhadjhabib/orthopedic-surgeon-website-showcase"><img src="assets/projects/orthopedic-surgeon.webp" alt="Orthopaedic surgeon website home page"></a><br>
       <b>Dr. ALLAOUI</b> · Orthopaedic surgeon website<br>
       <sub>Specialities, consultation hours and appointment requests in French and Arabic.</sub><br>
       <sub><a href="https://traumatologue-orthopediste-oran.com/">Live</a> · <a href="https://github.com/jalilhadjhabib/orthopedic-surgeon-website-showcase">Showcase</a></sub>
