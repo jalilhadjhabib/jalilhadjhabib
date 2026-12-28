@@ -50,7 +50,7 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
       <a href="https://github.com/jalilhadjhabib/pilepo-showcase"><img src="assets/projects/pilepo.webp" alt="Pilepo landing page"></a><br>
       <b>Pilepo</b> · Mobile app, personal project<br>
       <sub>Finds the fairest meeting point for 2 to 6 people around Paris from everyone's real transit time.</sub><br>
-      <sub><a href="https://a-tte.fr/">Product site</a> · <a href="https://github.com/jalilhadjhabib/pilepo-showcase">Showcase</a></sub>
+      <sub><a href="https://pilepo.fr/">Product site</a> · <a href="https://github.com/jalilhadjhabib/pilepo-showcase">Showcase</a></sub>
     </td>
   </tr>
   <tr>
