@@ -6,7 +6,7 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
 
 [Portfolio](https://jalilhadjhabib.com/) · [Résumé (PDF)](https://jalilhadjhabib.com/cv/Abdel_Djalil_Hadj_Habib.pdf) · [LinkedIn](https://www.linkedin.com/in/jalilhadjhabib/) · [Email](mailto:jhadjhabib@gmail.com)
 
-<img src="assets/banner.webp" width="100%" alt="Screens of MaRéceptionniste, Mizaneytek, GymTracker and À toute">
+<img src="assets/banner.webp" width="100%" alt="Screens of MaRéceptionniste, Mizaneytek, GymTracker and Pilepo">
 
 **Backend** &nbsp;
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
@@ -47,10 +47,10 @@ I design, build and ship complete products: SaaS, mobile apps and business platf
       <sub><a href="https://mareceptionniste.fr/">Live</a> · <a href="https://github.com/jalilhadjhabib/mareceptionniste-showcase">Showcase</a></sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/jalilhadjhabib/a-tte-showcase"><img src="assets/projects/a-toute.webp" alt="À toute landing page"></a><br>
-      <b>À toute</b> · Mobile app, personal project<br>
+      <a href="https://github.com/jalilhadjhabib/pilepo-showcase"><img src="assets/projects/pilepo.webp" alt="Pilepo landing page"></a><br>
+      <b>Pilepo</b> · Mobile app, personal project<br>
       <sub>Finds the fairest meeting point for 2 to 6 people around Paris from everyone's real transit time.</sub><br>
-      <sub><a href="https://a-tte.fr/">Product site</a> · <a href="https://github.com/jalilhadjhabib/a-tte-showcase">Showcase</a></sub>
+      <sub><a href="https://a-tte.fr/">Product site</a> · <a href="https://github.com/jalilhadjhabib/pilepo-showcase">Showcase</a></sub>
     </td>
   </tr>
   <tr>
